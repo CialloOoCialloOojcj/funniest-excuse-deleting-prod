@@ -1,0 +1,1 @@
+I was only testing whether our backups worked. The test finished in 0.3 seconds — because there were no backups.
